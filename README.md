@@ -4,7 +4,7 @@
 
 A dark Victorian hidden object mystery for Android.
 
-## [▶ Play it on Google Play](https://play.google.com/store/apps/details?id=com.ravenhollow.shadowsofravenhollow)
+<a href="https://play.google.com/store/apps/details?id=com.ravenhollow.shadowsofravenhollow"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="90"></a>
 
 https://play.google.com/store/apps/details?id=com.ravenhollow.shadowsofravenhollow
 
@@ -44,10 +44,12 @@ You are Mara Ashwick. Your grandmother has disappeared, but her tea is still war
 
 ## Play the game
 
-[Download Shadows of Ravenhollow on Google Play](https://play.google.com/store/apps/details?id=com.ravenhollow.shadowsofravenhollow)
+<a href="https://play.google.com/store/apps/details?id=com.ravenhollow.shadowsofravenhollow"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="90"></a>
 
 ## About this page
 
 This page only presents the game. The source code is private and is not included here.
 
 Copyright © 2026. All rights reserved. See [COPYRIGHT.md](COPYRIGHT.md).
+
+Google Play and the Google Play logo are trademarks of Google LLC.
