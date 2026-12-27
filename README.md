@@ -42,6 +42,7 @@ You are Mara Ashwick. Your grandmother has disappeared, but her tea is still war
 |---|---|
 | ![The Hall of Million Mirrors](images/hall-of-million-mirrors.jpg) | ![The Mirror Queen](images/mirror-queen.jpg) |
 | ![The Last Dinner](images/last-dinner.jpg) | ![The Queen's Bedchamber](images/queens-bedchamber.jpg) |
+| ![The Broken Clown](images/broken-clown.jpg) | ![The Sleeping Giant](images/sleeping-giant.jpg) |
 
 ## Play the game
 
