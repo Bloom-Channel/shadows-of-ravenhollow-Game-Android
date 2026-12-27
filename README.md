@@ -38,9 +38,10 @@ You are Mara Ashwick. Your grandmother has disappeared, but her tea is still war
 
 | | |
 |---|---|
-| ![Title screen](images/title-screen.jpg) | ![Chapter 1](images/chapter-1.jpg) |
-| ![The Town Square](images/town-square.jpg) | ![The Mirror Market](images/mirror-market.jpg) |
-| ![Elias Wren's Clock Shop](images/clock-shop.jpg) | ![The Veil Gate](images/veil-gate.jpg) |
+| ![Title screen](images/title-screen.jpg) | ![Elias Wren's Clock Shop](images/clock-shop.jpg) |
+| ![The Veil Gate](images/veil-gate.jpg) | ![The Mirror Market](images/mirror-market.jpg) |
+| ![The Hall of Million Mirrors](images/hall-of-million-mirrors.jpg) | ![The Mirror Queen](images/mirror-queen.jpg) |
+| ![The Last Dinner](images/last-dinner.jpg) | ![The Queen's Bedchamber](images/queens-bedchamber.jpg) |
 
 ## Play the game
 
