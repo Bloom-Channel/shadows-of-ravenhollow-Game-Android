@@ -39,7 +39,6 @@ You are Mara Ashwick. Your grandmother has disappeared, but her tea is still war
 | | |
 |---|---|
 | ![Title screen](images/title-screen.jpg) | ![Elias Wren's Clock Shop](images/clock-shop.jpg) |
-| ![The Veil Gate](images/veil-gate.jpg) | ![The Mirror Market](images/mirror-market.jpg) |
 | ![The Hall of Million Mirrors](images/hall-of-million-mirrors.jpg) | ![The Mirror Queen](images/mirror-queen.jpg) |
 | ![The Last Dinner](images/last-dinner.jpg) | ![The Queen's Bedchamber](images/queens-bedchamber.jpg) |
 
